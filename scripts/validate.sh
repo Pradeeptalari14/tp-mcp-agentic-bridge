@@ -15,7 +15,7 @@ python3 mcp_gateway_router.py > /dev/null
 echo "✓ Tool dispatch and RBAC filtering successful."
 
 echo "[3/4] Validating TypeScript Bridge syntax..."
-npx --yes tsc --noEmit mcp_client_bridge.ts
+npx --yes -p typescript tsc --skipLibCheck --noEmit mcp_client_bridge.ts
 echo "✓ TypeScript compilation clean."
 
 echo "[4/4] Validating Kubernetes Manifest..."
