@@ -31,5 +31,6 @@ jobs:
 
       - name: Execute Validation Suite
         run: |
+          python -m pip install --quiet pydantic
           chmod +x scripts/validate.sh
           bash scripts/validate.sh
